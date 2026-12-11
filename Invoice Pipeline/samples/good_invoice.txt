@@ -1,0 +1,9 @@
+ABC Traders
+Invoice No: INV-1001
+Date: 2026-11-05
+2 x Pen @ 10.00 = 20.00
+3 x Notebook @ 10.00 = 30.00
+Subtotal: 50.00
+Tax (18%): 9.00
+Total: 59.00
+Currency: INR

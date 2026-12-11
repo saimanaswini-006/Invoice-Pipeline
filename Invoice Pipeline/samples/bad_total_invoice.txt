@@ -1,0 +1,8 @@
+XYZ Supplies
+Invoice No: INV-2002
+Date: 2026-11-06
+1 x Stapler @ 100.00 = 100.00
+Subtotal: 100.00
+Tax (18%): 18.00
+Total: 150.00
+Currency: INR
